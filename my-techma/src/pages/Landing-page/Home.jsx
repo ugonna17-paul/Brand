@@ -25,6 +25,7 @@ import pipedrive from '../../assets/Images/pipedrive.png'
 import level from '../../assets/Images/lvl.png'
 import make from '../../assets/Images/make.png'
 import Footer from '../Footer/Footer';
+import TeamSection from '../TeamSection';
 
 
 const Home = () => {
@@ -273,6 +274,8 @@ const Home = () => {
                     See More Reviews →
                 </button>
             </section>
+
+            <TeamSection />
 
 
             <section class="contact-section">
